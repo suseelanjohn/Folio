@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Folio" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F7F6F2</item>
+        <item name="android:colorAccent">#315C4C</item>
+    </style>
+    <string name="app_name">Folio</string>
+</resources>
